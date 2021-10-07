@@ -1,6 +1,5 @@
-Liste des différentes pages :
+Memories
 
-- Cahier des charges
-- Schéma de la base de données
-- Diagramme d'utilisation
-- Recherche d'idées
+[ Insérer ici le logo ]
+
+[ Insérer ici une description du projet ]
