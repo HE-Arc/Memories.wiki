@@ -40,9 +40,13 @@ Uniquement les memories de l'utilisteur sont supprimable.
 - La page memories permet de voir la liste de nos memories;
 - En cliquant sur un memory nous pouvons le visualiser de 2 façons:
   - Version "blog" avec un slideshow
- AJOUTER IMAGE
+![image](https://user-images.githubusercontent.com/91072148/138069630-e979ef3e-4db8-4eb3-ac32-a82d2639c50b.png)
+
+
   - Version album photo
- AJOUTER IMAGE
+
+![image](https://user-images.githubusercontent.com/91072148/138069497-7d3c9575-8188-47a9-88a8-dc3a6fbd9b38.png)
+
 
 
 ## Gestion des utilisteurs
