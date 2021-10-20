@@ -26,6 +26,8 @@ Chaque memory peut contenir :
 - Une liste de photos;
 - Une description effectué via un éditeur (par exemple via Vue2Editor).
 
+![image](https://user-images.githubusercontent.com/91072148/138069738-46fa3d18-eade-4fc4-b48c-1c85f9193961.png)
+
 
 ### Modification
 
@@ -38,6 +40,9 @@ Uniquement les memories de l'utilisteur sont supprimable.
 ### Visualisation
 
 - La page memories permet de voir la liste de nos memories;
+![image](https://user-images.githubusercontent.com/91072148/138069833-3212016d-1608-482f-bfd3-8a575d907831.png)
+
+
 - En cliquant sur un memory nous pouvons le visualiser de 2 façons:
   - Version "blog" avec un slideshow
 ![image](https://user-images.githubusercontent.com/91072148/138069630-e979ef3e-4db8-4eb3-ac32-a82d2639c50b.png)
