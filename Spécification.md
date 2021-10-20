@@ -97,5 +97,4 @@ Ajout des fonctionnalitées :
 - Lors d'un clique sur le marker, ajouter la possibilité d'ouvrir le memory en question.
 
 
-
-AJOUTER MIND MAP
+![](https://ibb.co/2jHy4Zb)
