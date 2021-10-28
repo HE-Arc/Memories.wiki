@@ -39,6 +39,8 @@ Uniquement les memories de l'utilisteur sont supprimable.
 
 ### Visualisation
 
+Lien de la maquette Figma : https://www.figma.com/file/rOBeTBbpVUWztsp8gLBjHy/Design-Memories?node-id=0%3A1
+
 - La page memories permet de voir la liste de nos memories;
 ![image](https://user-images.githubusercontent.com/91072148/138069833-3212016d-1608-482f-bfd3-8a575d907831.png)
 
