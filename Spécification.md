@@ -12,6 +12,8 @@ Le but du projet est de réaliser une application web avec les spécifications s
 
 Réaliser une application web avec le framework Laravel et VueJS.
 
+Lien de la maquette Figma : https://www.figma.com/file/rOBeTBbpVUWztsp8gLBjHy/Design-Memories?node-id=0%3A1
+
 ## Gestion de memories
 
 ### Création
@@ -38,8 +40,6 @@ Uniquement les memories de l'utilisteur sont modifiable (nom, lieu, photos, ...)
 Uniquement les memories de l'utilisteur sont supprimable.
 
 ### Visualisation
-
-Lien de la maquette Figma : https://www.figma.com/file/rOBeTBbpVUWztsp8gLBjHy/Design-Memories?node-id=0%3A1
 
 - La page memories permet de voir la liste de nos memories;
 ![image](https://user-images.githubusercontent.com/91072148/138069833-3212016d-1608-482f-bfd3-8a575d907831.png)
