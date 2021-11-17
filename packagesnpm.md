@@ -1,2 +1,4 @@
-npm install --save @fortawesome/fontawesome-free
+npm i --save @fortawesome/vue-fontawesome@prerelease
+
+
 npm install vue-moment
