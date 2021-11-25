@@ -7,3 +7,4 @@ npm install vue3-editor
 
 npm install -D @vue-leaflet/vue-leaflet
 
+npm install leaflet-geosearch
